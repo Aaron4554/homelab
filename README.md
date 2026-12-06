@@ -9,17 +9,21 @@ I'd like if it ended up like this
     |- deploymentTopologies/
       |- .drawio
       |- .drawio.png
+      |- README.md
     |- physicalTopologies/
       |- .drawio
       |- .drawio.png
+      |- README.md
     |- logicalTopologies/
       |- networkOverview/
         |- .drawio
         |- .drawio.png
+        |- README.md
       |- applications/
         |- app/
           |- .drawio
           |- .drawio.png
+          |- README.md
   |- ADLs/
     |- ADR:xxxx: Decision
 |- future/
